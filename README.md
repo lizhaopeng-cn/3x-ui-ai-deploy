@@ -4,7 +4,7 @@
 
 填一份配置，让 AI 助手部署并验证你的 [3x-ui](https://github.com/MHSanaei/3x-ui) 服务器。你决定用哪个域名、开哪些服务、谁能登录；助手按手册实施，最后告诉你哪些测试通过了、哪些还没有验证。
 
-这是非官方的 Markdown 部署手册，不是一键安装脚本。**[打开部署模板（中文）](./ai-server-proxy-deployment-template.md)**
+这是 Markdown 部署手册，不是一键安装脚本。**[打开部署模板（中文）](./ai-server-proxy-deployment-template.md)**
 
 ## 从哪里开始
 
