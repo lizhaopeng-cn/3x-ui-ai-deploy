@@ -4,7 +4,7 @@
 
 Fill out one configuration block and give it to an AI assistant to deploy and verify your [3x-ui](https://github.com/MHSanaei/3x-ui) server. You choose the domain, services, and administrators. The assistant follows the runbook and reports what passed, what failed, and what remains untested.
 
-This is an unofficial Markdown runbook, not a one-click installer. **[Open the deployment template (in Chinese)](./ai-server-proxy-deployment-template.md)**. The configuration keys are in English; you can ask your assistant to explain the settings and report its results in English.
+This is a Markdown runbook, not a one-click installer. **[Open the deployment template (in Chinese)](./ai-server-proxy-deployment-template.md)**. The configuration keys are in English; you can ask your assistant to explain the settings and report its results in English.
 
 ## Quick start
 
