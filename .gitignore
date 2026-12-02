@@ -1,0 +1,6 @@
+# 公开目录只接收下列通用文档，避免误暂存私有部署产物。
+*
+!/.gitignore
+!/README.md
+!/README.en.md
+!/ai-server-proxy-deployment-template.md
